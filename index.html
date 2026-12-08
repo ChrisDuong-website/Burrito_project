@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta
+    name="description"
+    content="Fire Burrito : des burritos frais et savoureux préparés chaque jour."
+  >
+  <meta name="theme-color" content="#fff9f0">
+
+  <title>Fire Burrito — Le goût de l’aventure</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <nav class="navigation container" aria-label="Navigation principale">
+      <a class="brand" href="#accueil" aria-label="Fire Burrito, accueil">
+        <span class="brand-icon" aria-hidden="true">🌯</span>
+        <span>Fire <strong>Burrito</strong></span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Ouvrir le menu"
+        aria-expanded="false"
+        aria-controls="nav-links"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#histoire">Notre histoire</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#emplacement">Emplacement</a></li>
+        <li><a class="nav-contact" href="#contact">Nous joindre</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-space" id="accueil">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> Frais, généreux, plein de vie</p>
+
+          <h1>
+            Une bouchée
+            <span>et le voyage</span>
+            commence.
+          </h1>
+
+          <p class="hero-description">
+            Des burritos préparés à la commande avec des ingrédients frais
+            et des saveurs qui réchauffent. Fire Burrito apporte un peu de
+            soleil mexicain à votre quartier.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#menu">
+              Découvrir le menu <span aria-hidden="true">→</span>
+            </a>
+            <a class="text-link" href="#histoire">
+              Notre histoire <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+
+          <div class="hero-note">
+            <span class="hero-note-icon" aria-hidden="true">🌶️</span>
+            <span>Du goût, de la fraîcheur et juste ce qu’il faut de piquant.</span>
+          </div>
+        </div>
+
+        <div class="hero-image-wrap reveal">
+          <img
+            class="hero-image"
+            src="images/burrito.1.jpg"
+            alt="Burrito frais garni de légumes et d’ingrédients colorés"
+          >
+          <div class="hero-sticker">
+            <span>Fait</span>
+            <strong>avec amour</strong>
+            <span aria-hidden="true">♥</span>
+          </div>
+          <div class="hero-caption">
+            <span class="caption-dot"></span>
+            Préparé frais, chaque jour
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-bottom container" aria-label="Nos engagements">
+        <span>Ingrédients frais</span>
+        <span class="separator" aria-hidden="true">✳</span>
+        <span>Saveurs authentiques</span>
+        <span class="separator" aria-hidden="true">✳</span>
+        <span>Bonheur à emporter</span>
+      </div>
+    </section>
+
+    <section class="story section-space" id="histoire">
+      <div class="container story-grid">
+        <div class="story-image-wrap reveal">
+          <img
+            src="images/cat.jpg"
+            alt="Un camion de cuisine de rue prêt à servir ses clients"
+            loading="lazy"
+          >
+          <div class="story-image-label">
+            <span aria-hidden="true">📍</span>
+            Toujours près de chez vous
+          </div>
+        </div>
+
+        <div class="story-content reveal">
+          <p class="eyebrow">Notre histoire</p>
+          <h2>De la bonne bouffe.<br><span>De belles rencontres.</span></h2>
+          <p>
+            Fire Burrito est un camion de bouffe inspiré par la cuisine
+            mexicaine et les repas partagés entre amis. Nous préparons
+            chaque commande avec soin, en misant sur des ingrédients frais,
+            des recettes généreuses et un accueil chaleureux.
+          </p>
+          <p>
+            Notre mission est simple : apporter un repas délicieux et
+            abordable dans votre quartier, puis repartir avec le sourire.
+          </p>
+          <a class="text-link" href="#emplacement">
+            Suivre notre parcours <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+<section class="menu-section section-space" id="menu">
+  <div class="container">
+    <div class="section-heading reveal">
+      <p class="eyebrow">Tout juste préparé</p>
+      <h2>Le menu Fire Burrito</h2>
+      <p>Des plats généreux et des douceurs pour combler toutes les faims.</p>
+    </div>
+
+    <!-- Plats principaux -->
+    <div class="menu-category">
+      <h3 class="menu-category-title">Plats principaux</h3>
+
+      <div class="menu-grid">
+        <article class="menu-card reveal">
+          <div class="menu-card-image">
+            <img src="images/burrito.2.webp" alt="Burrito au poulet grillé" loading="lazy">
+            <span class="menu-tag">Le favori</span>
+          </div>
+          <div class="menu-card-content">
+            <div class="menu-card-title">
+              <h3>Burrito classique</h3>
+              <span class="price">10,00 $</span>
+            </div>
+            <p>Poulet grillé, riz, haricots noirs, fromage et salsa maison.</p>
+            <span class="menu-card-note">Doux et savoureux</span>
+          </div>
+        </article>
+
+        <article class="menu-card reveal">
+          <div class="menu-card-image">
+            <img src="images/burrito.3.jpg" alt="Burrito végétarien aux légumes grillés" loading="lazy">
+            <span class="menu-tag tag-green">Végé</span>
+          </div>
+          <div class="menu-card-content">
+            <div class="menu-card-title">
+              <h3>Burrito végétarien</h3>
+              <span class="price">9,00 $</span>
+            </div>
+            <p>Légumes grillés, riz, haricots noirs et guacamole crémeux.</p>
+            <span class="menu-card-note">Frais et coloré</span>
+          </div>
+        </article>
+
+        <article class="menu-card reveal">
+          <div class="menu-card-image">
+            <img src="images/burrito.1.jpg" alt="Burrito épicé garni de salsa" loading="lazy">
+            <span class="menu-tag tag-red">Épicé</span>
+          </div>
+          <div class="menu-card-content">
+            <div class="menu-card-title">
+              <h3>Burrito épicé</h3>
+              <span class="price">11,00 $</span>
+            </div>
+            <p>Bœuf assaisonné, jalapeños, fromage et sauce piquante.</p>
+            <span class="menu-card-note">Pour les amateurs de piquant</span>
+          </div>
+        </article>
+
+        <article class="menu-card reveal">
+          <div class="menu-card-image">
+            <img src="images/burrito.4.jpg" alt="Burrito au porc barbecue" loading="lazy">
+            <span class="menu-tag">Nouveau</span>
+          </div>
+          <div class="menu-card-content">
+            <div class="menu-card-title">
+              <h3>Burrito barbecue</h3>
+              <span class="price">12,00 $</span>
+            </div>
+            <p>Porc effiloché, riz, maïs, fromage et sauce barbecue.</p>
+            <span class="menu-card-note">Fumé et généreux</span>
+          </div>
+        </article>
+
+        <article class="menu-card reveal">
+          <div class="menu-card-image">
+            <img src="images/burrito.5.webp" alt="Burrito déjeuner aux œufs et légumes" loading="lazy">
+            <span class="menu-tag tag-green">Matin</span>
+          </div>
+          <div class="menu-card-content">
+            <div class="menu-card-title">
+              <h3>Burrito déjeuner</h3>
+              <span class="price">10,00 $</span>
+            </div>
+            <p>Œufs, pommes de terre, fromage, haricots noirs et salsa.</p>
+            <span class="menu-card-note">Parfait pour bien commencer la journée</span>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <!-- Desserts -->
+    <div class="menu-category">
+      <h3 class="menu-category-title">Desserts</h3>
+
+      <div class="menu-grid menu-grid-small">
+        <article class="menu-card menu-card-small reveal">
+          <div class="small-card-icon" aria-hidden="true">🍪</div>
+          <div class="menu-card-content">
+            <div class="menu-card-title">
+              <h3>Biscuit maison</h3>
+              <span class="price">3,00 $</span>
+            </div>
+            <p>Biscuit moelleux aux pépites de chocolat.</p>
+          </div>
+        </article>
+
+        <article class="menu-card menu-card-small reveal">
+          <div class="small-card-icon" aria-hidden="true">🍩</div>
+          <div class="menu-card-content">
+            <div class="menu-card-title">
+              <h3>Churros à la cannelle</h3>
+              <span class="price">4,00 $</span>
+            </div>
+            <p>Churros croustillants saupoudrés de sucre et de cannelle.</p>
+          </div>
+        </article>
+
+        <article class="menu-card menu-card-small reveal">
+          <div class="small-card-icon" aria-hidden="true">🍮</div>
+          <div class="menu-card-content">
+            <div class="menu-card-title">
+              <h3>Flan maison</h3>
+              <span class="price">4,00 $</span>
+            </div>
+            <p>Flan crémeux nappé de caramel.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <!-- Boissons -->
+    <div class="menu-category">
+      <h3 class="menu-category-title">Boissons</h3>
+
+      <div class="menu-grid menu-grid-small">
+        <article class="menu-card menu-card-small reveal">
+          <div class="small-card-icon" aria-hidden="true">🍋</div>
+          <div class="menu-card-content">
+            <div class="menu-card-title">
+              <h3>Limonade maison</h3>
+              <span class="price">2,00 $</span>
+            </div>
+            <p>Limonade fraîchement préparée avec des citrons.</p>
+          </div>
+        </article>
+
+        <article class="menu-card menu-card-small reveal">
+          <div class="small-card-icon" aria-hidden="true">🥛</div>
+          <div class="menu-card-content">
+            <div class="menu-card-title">
+              <h3>Horchata</h3>
+              <span class="price">3,00 $</span>
+            </div>
+            <p>Boisson fraîche à base de riz et de cannelle.</p>
+          </div>
+        </article>
+
+        <article class="menu-card menu-card-small reveal">
+          <div class="small-card-icon" aria-hidden="true">🥤</div>
+          <div class="menu-card-content">
+            <div class="menu-card-title">
+              <h3>Boisson gazeuse</h3>
+              <span class="price">2,00 $</span>
+            </div>
+            <p>Choisissez votre boisson gazeuse préférée.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <p class="menu-disclaimer reveal">
+      Les prix sont en dollars. Les ingrédients peuvent varier selon les disponibilités.
+    </p>
+  </div>
+</section>
+
+    <section class="promise section-space" aria-labelledby="promise-title">
+      <div class="container">
+        <div class="section-heading section-heading-light reveal">
+          <p class="eyebrow">Pourquoi Fire Burrito ?</p>
+          <h2 id="promise-title">La recette du bonheur.</h2>
+        </div>
+
+        <div class="promise-grid">
+          <article class="promise-card reveal">
+            <span class="promise-icon" aria-hidden="true">🥑</span>
+            <h3>Ingrédients frais</h3>
+            <p>Des ingrédients choisis avec soin et préparés chaque jour.</p>
+          </article>
+
+          <article class="promise-card reveal">
+            <span class="promise-icon" aria-hidden="true">⚡</span>
+            <h3>Service rapide</h3>
+            <p>Une commande préparée à la demande, sans attendre trop longtemps.</p>
+          </article>
+
+          <article class="promise-card reveal">
+            <span class="promise-icon" aria-hidden="true">🌮</span>
+            <h3>Saveurs généreuses</h3>
+            <p>Des recettes inspirées du Mexique, pleines de goût et de couleur.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="location section-space" id="emplacement">
+      <div class="container location-card reveal">
+        <div class="location-content">
+          <p class="eyebrow">Le camion est en route</p>
+          <h2>On se retrouve<br><span>dans votre quartier ?</span></h2>
+          <p>
+            Adresse : 214, avenue Augusta, Toronto (Ontario) M5T 2L6
+            -Notre camion est situé au cœur du quartier Kensington Market,
+            un endroit populaire pour la cuisine de rue.
+          </p>
+          <a class="button button-light" href="#contact">
+            Nous contacter <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <div class="location-art" aria-hidden="true">
+          <div class="map-grid"></div>
+          <span class="map-pin pin-one">📍</span>
+          <span class="map-pin pin-two">🌯</span>
+          <span class="map-pin pin-three">📍</span>
+          <span class="map-route"></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section-space" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-intro reveal">
+          <p class="eyebrow">Une question ?</p>
+          <h2>On serait ravis<br><span>de vous lire.</span></h2>
+          <p>
+            Une question sur le menu, un événement ou notre prochain arrêt ?
+            Envoyez-nous un message.
+          </p>
+
+          <div class="contact-details">
+            <a href="tel:+14165551234">
+              <span class="contact-detail-icon" aria-hidden="true">☎</span>
+              <span>
+                <small>Téléphone</small>
+                <strong>(416) 555-1234</strong>
+              </span>
+            </a>
+
+            <a href="mailto:bonjour@fireburrito.ca">
+              <span class="contact-detail-icon" aria-hidden="true">✉</span>
+              <span>
+                <small>Courriel</small>
+                <strong>bonjour@fireburrito.ca</strong>
+              </span>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contact-form">
+          <div class="form-row">
+            <label for="name">Votre nom</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Ex. John Doe"
+              autocomplete="name"
+              required
+            >
+          </div>
+
+          <div class="form-row">
+            <label for="email">Votre courriel</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="John.Doe@exemple.com"
+              autocomplete="email"
+              required
+            >
+          </div>
+
+          <div class="form-row">
+            <label for="message">Votre message</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              placeholder="Comment pouvons-nous vous aider ?"
+              required
+            ></textarea>
+          </div>
+
+          <button class="button button-primary form-submit" type="submit">
+            Préparer le message <span aria-hidden="true">→</span>
+          </button>
+
+          <p class="form-note" id="form-status" aria-live="polite">
+            Le bouton ouvrira votre application de courriel.
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <a class="brand footer-brand" href="#accueil">
+        <span class="brand-icon" aria-hidden="true">🌯</span>
+        <span>Fire <strong>Burrito</strong></span>
+      </a>
+
+      <p>Du soleil dans chaque bouchée.</p>
+
+      <p class="copyright">
+        © <span id="current-year">2026</span> Fire Burrito. Tous droits réservés.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
